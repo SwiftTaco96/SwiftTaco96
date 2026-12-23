@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hey folks, I'm SwiftTaco96
 
-<!--
-**SwiftTaco96/SwiftTaco96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer. Writing software, learning in public.
 
-Here are some ideas to get you started:
+### About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📍 Based in Nantes, France
+- 🔭 Currently building a tool that scratches my own itch
+- 💬 Ask me about web performance
+- 🎯 Interested in type systems and web performance
+
+### Right now
+
+- 🔨 Building a side project that keeps growing
+- 📚 Learning Rust and Haskell
+- 🧪 Exploring clean code
+
+### Daily drivers
+
+- `Zig`
+- `OCaml`
+- `PHP`
+- `Elixir`
+- `Scala`
+- `C`
+- `Lua`
+
+### Random fact
+
+- ⚡ I enjoy reading other people's dotfiles.
+
+### Beyond code
+
+- Big on chess
+- Will happily debate editor themes
